@@ -1,0 +1,31 @@
+{
+  "name": "terminal-portfolio",
+  "version": "1.0.0",
+  "description": "Interactive terminal-style portfolio website showcasing AI & Security Engineering experience",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lynanguyen0515/terminal-portfolio.git"
+  },
+  "keywords": [
+    "portfolio",
+    "terminal",
+    "interactive",
+    "web",
+    "javascript",
+    "html",
+    "css",
+    "cybersecurity",
+    "ai-engineer"
+  ],
+  "author": "Ly Na Nguyen <lyna.nguyen@columbia.edu>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/lynanguyen0515/terminal-portfolio/issues"
+  },
+  "homepage": "https://lynanguyen0515.github.io/terminal-portfolio"
+} 

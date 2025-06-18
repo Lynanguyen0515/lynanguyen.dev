@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <div class="header-buttons">
+                    <div class="button close"></div>
+                    <div class="button minimize"></div>
+                    <div class="button maximize"></div>
+                </div>
+                <div class="terminal-title">lynanguyen@techgirly-terminal</div>
+            </div>
+            
+            <div class="terminal-body">
+                <div class="terminal-content" id="terminal-content">
+                    <div class="terminal-line">
+                        <span class="prompt">lynanguyen@techgirly:~$</span>
+                        <span class="command">welcome</span>
+                    </div>
+                    <div class="output welcome-message">
+                        <pre class="ascii-art">
+██╗  ██╗   ██╗    ███╗   ██╗ █████╗     ███╗   ██╗ ██████╗ ██╗   ██╗██╗   ██╗███████╗███╗   ██╗
+██║  ╚██╗ ██╔╝    ████╗  ██║██╔══██╗    ████╗  ██║██╔════╝ ██║   ██║╚██╗ ██╔╝██╔════╝████╗  ██║
+██║   ╚████╔╝     ██╔██╗ ██║███████║    ██╔██╗ ██║██║  ███╗██║   ██║ ╚████╔╝ █████╗  ██╔██╗ ██║
+██║    ╚██╔╝      ██║╚██╗██║██╔══██║    ██║╚██╗██║██║   ██║██║   ██║  ╚██╔╝  ██╔══╝  ██║╚██╗██║
+███████╗██║       ██║ ╚████║██║  ██║    ██║ ╚████║╚██████╔╝╚██████╔╝   ██║   ███████╗██║ ╚████║
+╚══════╝╚═╝       ╚═╝  ╚═══╝╚═╝  ╚═╝    ╚═╝  ╚═══╝ ╚═════╝  ╚═════╝    ╚═╝   ╚══════╝╚═╝  ╚═══╝
+                        </pre>
+                        <p class="welcome-text">Welcome to Ly Na's interactive terminal portfolio!</p>
+                        <p class="help-hint">AI & Security Engineer | ex-Microsoft, Amazon, and Deloitte | Hackathon Organizer</p>
+                        <p class="help-hint">Type <span class="highlight">'help'</span> to see available commands.</p>
+                    </div>
+                </div>
+                
+                <div class="terminal-input-line">
+                    <span class="prompt">lynanguyen@techgirly:~$</span>
+                    <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false" autofocus>
+                    <span class="cursor" id="cursor">|</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="suggestions" id="suggestions"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
